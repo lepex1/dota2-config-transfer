@@ -1,0 +1,14 @@
+/target/
+/tmp/
+/dist/
+/repomix-output.*
+
+# Local Steam data and backups
+userdata/
+_backup_570_*/
+*.vdf
+*.vcfg
+*.cfg
+hero_grid_config.json
+avatarcache/
+.dota2-config-transfer
