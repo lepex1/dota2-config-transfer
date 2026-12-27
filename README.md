@@ -113,7 +113,7 @@ cargo test --release --locked
 cargo build --release --locked
 ```
 
-Файл программы: `target\release\dota2-config-transfer.exe`. В ZIP входят [лицензия программы](LICENSE) (MIT) и [лицензия шрифта Material Icons Round](assets/material-icons/LICENSE) (Apache 2.0).
+Файл программы: `target\release\dota2-config-transfer.exe`. В ZIP входят [лицензия программы](LICENSE) (MIT), [лицензия Material Icons Round](assets/material-icons/LICENSE) (Apache 2.0) и [лицензии зависимостей и встроенных шрифтов](THIRD-PARTY-NOTICES.txt).
 
 Для сборки ZIP на распространение используйте параметры ниже. Они статически подключают CRT и убирают абсолютные пути проекта и кэша Cargo из диагностических строк.
 

@@ -113,7 +113,7 @@ cargo test --release --locked
 cargo build --release --locked
 ```
 
-The executable is `target\release\dota2-config-transfer.exe`. The ZIP includes the [app license](LICENSE) (MIT) and the [Material Icons Round font license](assets/material-icons/LICENSE) (Apache 2.0).
+The executable is `target\release\dota2-config-transfer.exe`. The ZIP includes the [app license](LICENSE) (MIT), the [Material Icons Round license](assets/material-icons/LICENSE) (Apache 2.0), and [license notices for dependencies and embedded fonts](THIRD-PARTY-NOTICES.txt).
 
 Use these flags if you're building a ZIP to distribute. They link the CRT statically and remove absolute paths to the project and Cargo cache from diagnostic messages.
 
